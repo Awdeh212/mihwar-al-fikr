@@ -1,0 +1,7 @@
+employee_id,employee_name,agent_filename,department,job_title,reporting_to,employment_status,role_approval_status,permissions_status,notes
+EMP-001,orchestrator,orchestrator.md,الإدارة التنفيذية,المدير التنفيذي لعمليات الذكاء الاصطناعي,المالك,ACTIVE,APPROVED_FOR_PILOT,PENDING_SECURITY_REVIEW,Modern employee profile created under MIHWAR-AI-STAFF-AND-SKILL-MIGRATION-001
+EMP-002,strategy-agent,strategy-agent.md,الاستراتيجية والاستخبارات التنافسية,الاستراتيجي,EMP-001,ACTIVE,APPROVED_FOR_PILOT,PENDING_SECURITY_REVIEW,Modern employee profile created under MIHWAR-AI-STAFF-AND-SKILL-MIGRATION-001
+EMP-003,research-agent,research-agent.md,البحث والتطوير التحريري,الباحث والمدقق,EMP-001,ACTIVE,APPROVED_FOR_PILOT,PENDING_SECURITY_REVIEW,Modern employee profile created under MIHWAR-AI-STAFF-AND-SKILL-MIGRATION-001
+EMP-004,script-agent,script-agent.md,البحث والتطوير التحريري,الكاتب والمحرر,EMP-001,ACTIVE,APPROVED_FOR_PILOT,PENDING_SECURITY_REVIEW,Modern employee profile created under MIHWAR-AI-STAFF-AND-SKILL-MIGRATION-001
+EMP-005,visual-agent,visual-agent.md,الإنتاج وما بعد الإنتاج,المخرج ومنتج الفيديو,EMP-001,ACTIVE,APPROVED_FOR_PILOT,PENDING_SECURITY_REVIEW,Modern employee profile created under MIHWAR-AI-STAFF-AND-SKILL-MIGRATION-001
+EMP-006,qa-agent,qa-agent.md,الجودة والتحليلات والتعلم,أخصائي الجودة والنمو,EMP-001,ACTIVE,APPROVED_FOR_PILOT,PENDING_SECURITY_REVIEW,Modern employee profile created under MIHWAR-AI-STAFF-AND-SKILL-MIGRATION-001

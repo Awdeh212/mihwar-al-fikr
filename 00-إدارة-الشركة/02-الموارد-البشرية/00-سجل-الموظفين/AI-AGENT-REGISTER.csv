@@ -1,0 +1,7 @@
+agent_id,agent_type,employee_id,agent_filename,purpose,department_or_service,status,notes
+orchestrator,EMPLOYEE_AGENT,EMP-001,orchestrator.md,تنسيق المهام وتوجيه الموظفين الخمسة ومتابعة التسليمات والإبلاغ عن الاعتمادات,الإدارة التنفيذية,ACTIVE,Primary agent; 5 authorized employee subagents
+strategy-agent,EMPLOYEE_AGENT,EMP-002,strategy-agent.md,تقييم الأفكار وتحديد الزاوية والجمهور والأولوية,الاستراتيجية والاستخبارات التنافسية,ACTIVE,Subagent; no independent approval
+research-agent,EMPLOYEE_AGENT,EMP-003,research-agent.md,البحث وجمع الأدلة والتحقق من الادعاءات,البحث والتطوير التحريري,ACTIVE,Subagent; no independent approval
+script-agent,EMPLOYEE_AGENT,EMP-004,script-agent.md,كتابة السكريبتات الطويلة والقصيرة وهندسة السرد,البحث والتطوير التحريري,ACTIVE,Subagent; scoped production access; no independent approval
+visual-agent,EMPLOYEE_AGENT,EMP-005,visual-agent.md,التوجيه البصري وقصة المشاهد ومتطلبات الصوت وخطة المونتاج,الإنتاج وما بعد الإنتاج,ACTIVE,Subagent; scoped production access; no independent approval
+qa-agent,EMPLOYEE_AGENT,EMP-006,qa-agent.md,النقد التحريري المستقل ومراجعة الجودة وتحليل الأداء,الجودة والتحليلات والتعلم,ACTIVE,Subagent; read-only reviewer

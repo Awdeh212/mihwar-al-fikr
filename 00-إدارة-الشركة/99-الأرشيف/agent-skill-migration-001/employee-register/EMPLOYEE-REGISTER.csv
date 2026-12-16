@@ -1,0 +1,26 @@
+employee_id,employee_name,agent_filename,department,job_title,reporting_to,employment_status,role_approval_status,permissions_status,notes
+EMP-001,orchestrator,orchestrator.md,الإدارة التنفيذية والتنسيق,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-002,research-agent,research-agent.md,الاستراتيجية,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-003,strategy-agent,strategy-agent.md,الاستراتيجية,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-004,content-agent,content-agent.md,المحتوى والأفكار,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-005,content-library-agent,content-library-agent.md,المحتوى والأفكار,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-006,long-form-agent,long-form-agent.md,البحث والتطوير التحريري,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-007,script-agent,script-agent.md,البحث والتطوير التحريري,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-008,shorts-agent,shorts-agent.md,البحث والتطوير التحريري,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-009,ai-handoff-agent,ai-handoff-agent.md,الإنتاج,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-010,video-editing-agent,video-editing-agent.md,الإنتاج,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-011,visual-agent,visual-agent.md,الإنتاج,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-012,voice-production-agent,voice-production-agent.md,الإنتاج,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-013,publishing-agent,publishing-agent.md,التسويق والتوزيع,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-014,titles-hooks-agent,titles-hooks-agent.md,التسويق والتوزيع,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-015,community-management-agent,community-management-agent.md,إدارة المجتمع,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-016,ai-handoff-review-agent,ai-handoff-review-agent.md,الجودة والتحليلات,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-017,analytics-agent,analytics-agent.md,الجودة والتحليلات,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-018,audio-review-agent,audio-review-agent.md,الجودة والتحليلات,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-019,content-review-agent,content-review-agent.md,الجودة والتحليلات,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-020,image-review-agent,image-review-agent.md,الجودة والتحليلات,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-021,packaging-review-agent,packaging-review-agent.md,الجودة والتحليلات,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-022,qa-agent,qa-agent.md,الجودة والتحليلات,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-023,video-review-agent,video-review-agent.md,الجودة والتحليلات,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-024,sys-maintenance-agent,sys-maintenance-agent.md,العمليات التقنية,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.
+EMP-025,sys-version-agent,sys-version-agent.md,العمليات التقنية,PENDING REVIEW,PENDING REVIEW,ACTIVE,PENDING REVIEW,PENDING REVIEW,Existing agent file; role and authority pending review.

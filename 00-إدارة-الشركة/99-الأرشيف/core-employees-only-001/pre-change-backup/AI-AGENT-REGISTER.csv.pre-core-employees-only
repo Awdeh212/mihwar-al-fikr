@@ -1,0 +1,10 @@
+agent_id,agent_type,employee_id,agent_filename,purpose,department_or_service,status,notes
+orchestrator,EMPLOYEE_AGENT,EMP-001,orchestrator.md,تنسيق المهام وتوجيه الموظفين ومتابعة التسليمات والإبلاغ عن الاعتمادات,الإدارة التنفيذية,ACTIVE,Primary agent; retains 8 authorized subagents
+strategy-agent,EMPLOYEE_AGENT,EMP-002,strategy-agent.md,تقييم الأفكار وتحديد الزاوية والجمهور والأولوية,الاستراتيجية والاستخبارات التنافسية,ACTIVE,Subagent; no independent approval
+research-agent,EMPLOYEE_AGENT,EMP-003,research-agent.md,البحث وجمع الأدلة والتحقق من الادعاءات,البحث والتطوير التحريري,ACTIVE,Subagent; no independent approval
+script-agent,EMPLOYEE_AGENT,EMP-004,script-agent.md,كتابة السكريبتات الطويلة والقصيرة وهندسة السرد,البحث والتطوير التحريري,ACTIVE,Subagent; no independent approval
+visual-agent,EMPLOYEE_AGENT,EMP-005,visual-agent.md,التوجيه البصري وقصة المشاهد ومتطلبات الصوت وخطة المونتاج,الإنتاج وما بعد الإنتاج,ACTIVE,Subagent; no independent approval
+qa-agent,EMPLOYEE_AGENT,EMP-006,qa-agent.md,النقد التحريري المستقل ومراجعة الجودة وتحليل الأداء,الجودة والتحليلات والتعلم,ACTIVE,Subagent; read-only reviewer
+ai-handoff-agent,TECHNICAL_SERVICE,,ai-handoff-agent.md,بناء حزمة AI من محتوى معتمد,خدمة تقنية — تجهيز حزمة AI,ACTIVE,Not an employee; no EMP ID
+ai-handoff-review-agent,TECHNICAL_SERVICE,,ai-handoff-review-agent.md,فحص حزمة AI قبل التسليم,خدمة تقنية — مراجعة حزمة AI,ACTIVE,Not an employee; no EMP ID
+sys-maintenance-agent,TECHNICAL_SERVICE,,sys-maintenance-agent.md,صيانة وثائق النظام وتحديثها بأمر مالك,خدمة تقنية — صيانة النظام,ACTIVE,Not an employee; no EMP ID
