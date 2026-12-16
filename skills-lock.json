@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "create-skills": {
+      "commit": "a56d39fc513ac7059016a2196f4c9e72266461a5",
+      "computedHash": "b2eb10adfc2b97bed5a35ea5c0196de864308fe76858cc1d9ecb3aefac030c23",
+      "skillPath": "SKILL.md",
+      "source": "somasays/skill-creator",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
