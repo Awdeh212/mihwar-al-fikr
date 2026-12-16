@@ -2,78 +2,38 @@
   "$schema": "https://opencode.ai/config.json",
   "permissions": [
     {
-      "action": "filesystem_*",
-      "resource": "*",
-      "effect": "deny"
-    },
-    {
-      "action": "filesystem_write_file",
-      "resource": "*",
-      "effect": "deny"
-    },
-    {
-      "action": "filesystem_edit_file",
-      "resource": "*",
-      "effect": "deny"
-    },
-    {
-      "action": "filesystem_create_directory",
-      "resource": "*",
-      "effect": "deny"
-    },
-    {
-      "action": "filesystem_move_file",
-      "resource": "*",
-      "effect": "deny"
-    },
-    {
-      "action": "filesystem_read_file",
-      "resource": "*",
-      "effect": "allow"
-    },
-    {
-      "action": "filesystem_move_file",
-      "resource": "*",
-      "effect": "allow"
-    },
-    {
-      "action": "filesystem_list_directory",
-      "resource": "*",
-      "effect": "allow"
-    },
-    {
-      "action": "filesystem_get_file_info",
-      "resource": "*",
-      "effect": "allow"
-    },
-    {
-      "action": "subagent",
-      "resource": "*",
-      "effect": "deny"
-    },
-    {
-      "action": "external_directory",
-      "resource": "*",
-      "effect": "ask"
-    },
-    {
       "action": "read",
-      "resource": "محور الفكر — نظام الإنتاج/03-الإنتاج/**",
+      "resource": "*.env",
       "effect": "deny"
     },
     {
       "action": "read",
-      "resource": "C:/Users/ALlahabi/OneDrive/Desktop/mihwar-al-fikr/محور الفكر — نظام الإنتاج/03-الإنتاج/**",
+      "resource": "*.env.*",
+      "effect": "deny"
+    },
+    {
+      "action": "read",
+      "resource": "*.env.example",
+      "effect": "allow"
+    },
+    {
+      "action": "read",
+      "resource": "04-الإنتاج-والأصول/05-السجلات-والبيانات/مشاريع-الإنتاج/2026/فيديو-001/**",
+      "effect": "deny"
+    },
+    {
+      "action": "read",
+      "resource": "C:/Users/ALlahabi/OneDrive/Desktop/mihwar-al-fikr/04-الإنتاج-والأصول/05-السجلات-والبيانات/مشاريع-الإنتاج/2026/فيديو-001/**",
       "effect": "deny"
     },
     {
       "action": "edit",
-      "resource": "محور الفكر — نظام الإنتاج/03-الإنتاج/**",
+      "resource": "04-الإنتاج-والأصول/05-السجلات-والبيانات/مشاريع-الإنتاج/2026/فيديو-001/**",
       "effect": "deny"
     },
     {
       "action": "edit",
-      "resource": "C:/Users/ALlahabi/OneDrive/Desktop/mihwar-al-fikr/محور الفكر — نظام الإنتاج/03-الإنتاج/**",
+      "resource": "C:/Users/ALlahabi/OneDrive/Desktop/mihwar-al-fikr/04-الإنتاج-والأصول/05-السجلات-والبيانات/مشاريع-الإنتاج/2026/فيديو-001/**",
       "effect": "deny"
     }
   ],
@@ -116,71 +76,6 @@
   "policies": [
     {
       "action": "tool.use",
-      "resource": "subagent:*",
-      "effect": "allow"
-    },
-    {
-      "action": "tool.use",
-      "resource": "subagent:strategy-agent",
-      "effect": "allow"
-    },
-    {
-      "action": "tool.use",
-      "resource": "subagent:research-agent",
-      "effect": "allow"
-    },
-    {
-      "action": "tool.use",
-      "resource": "subagent:script-agent",
-      "effect": "allow"
-    },
-    {
-      "action": "tool.use",
-      "resource": "subagent:visual-agent",
-      "effect": "allow"
-    },
-    {
-      "action": "tool.use",
-      "resource": "subagent:qa-agent",
-      "effect": "allow"
-    },
-    {
-      "action": "tool.use",
-      "resource": "shell:*",
-      "effect": "allow"
-    },
-    {
-      "action": "tool.use",
-      "resource": "grep:*",
-      "effect": "deny"
-    },
-    {
-      "action": "tool.use",
-      "resource": "glob:*",
-      "effect": "deny"
-    },
-    {
-      "action": "tool.use",
-      "resource": "read:محور الفكر — نظام الإنتاج/03-الإنتاج/2026/فيديو-001/**",
-      "effect": "deny"
-    },
-    {
-      "action": "tool.use",
-      "resource": "read:C:/Users/ALlahabi/OneDrive/Desktop/mihwar-al-fikr/محور الفكر — نظام الإنتاج/03-الإنتاج/2026/فيديو-001/**",
-      "effect": "deny"
-    },
-    {
-      "action": "tool.use",
-      "resource": "edit:محور الفكر — نظام الإنتاج/03-الإنتاج/2026/فيديو-001/**",
-      "effect": "deny"
-    },
-    {
-      "action": "tool.use",
-      "resource": "edit:C:/Users/ALlahabi/OneDrive/Desktop/mihwar-al-fikr/محور الفكر — نظام الإنتاج/03-الإنتاج/2026/فيديو-001/**",
-      "effect": "deny"
-    },
-    {
-      "action": "tool.use",
       "resource": "read:*فيديو-001*",
       "effect": "deny"
     },
@@ -191,62 +86,8 @@
     },
     {
       "action": "tool.use",
-      "resource": "glob:محور الفكر — نظام الإنتاج/03-الإنتاج/**",
+      "resource": "glob:*فيديو-001*",
       "effect": "deny"
-    },
-    {
-      "action": "tool.use",
-      "resource": "glob:C:/Users/ALlahabi/OneDrive/Desktop/mihwar-al-fikr/محور الفكر — نظام الإنتاج/03-الإنتاج/**",
-      "effect": "deny"
-    },
-    {
-      "action": "tool.use",
-      "resource": "glob:**/03-الإنتاج/**",
-      "effect": "deny"
-    },
-    {
-      "action": "tool.use",
-      "resource": "glob:*03-الإنتاج*",
-      "effect": "deny"
-    },
-    {
-      "action": "tool.use",
-      "resource": "filesystem_*:*",
-      "effect": "deny"
-    },
-    {
-      "action": "tool.use",
-      "resource": "filesystem_read_file:*",
-      "effect": "allow"
-    },
-    {
-      "action": "tool.use",
-      "resource": "filesystem_move_file:*",
-      "effect": "allow"
-    },
-    {
-      "action": "tool.use",
-      "resource": "filesystem_list_directory:*",
-      "effect": "allow"
-    },
-    {
-      "action": "tool.use",
-      "resource": "filesystem_get_file_info:*",
-      "effect": "allow"
     }
-  ],
-  "mcp": {
-    "servers": {
-      "filesystem": {
-        "type": "local",
-        "command": [
-          "npx",
-          "-y",
-          "@modelcontextprotocol/server-filesystem",
-          "."
-        ],
-        "disabled": false
-      }
-    }
-  }
+  ]
 }
