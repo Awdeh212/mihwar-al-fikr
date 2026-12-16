@@ -1,0 +1,77 @@
+# ============================================================================
+# قالب بيان الحملة — CAMPAIGN MANIFEST TEMPLATE
+# ============================================================================
+# الحالة: TEMPLATE — لا مشروع فعلي، لا قيمة مخترعة.
+# المالك: orchestrator (الكتابة) · publishing-agent (تعبئة مراجع النشر).
+# القاعدة: مراجع ومعرّفات فقط — لا نسخ لعنوان/تاريخ/وصف الفيديو.
+# القاعدة: null = غير محسوم. لا تُستبدل بـ"N/A" ولا بقيمة تقديرية.
+# ============================================================================
+
+version: 1
+status: TEMPLATE
+project_id: null          # NEEDS_CONFIRMATION — صيغة PROJECT-ID لم تُعتمد بعد
+created_at: null
+owner_approval: PENDING
+
+# --- 1. المحتوى: الأب + الأبناء الثلاثة -----------------------------------
+content:
+  long_form:
+    content_id: null      # من VIDEOS-INDEX — لا يُخترع
+    state: NOT_READY      # NOT_READY/READY/SCHEDULED/PUBLISHED/FAILED/BLOCKED/UNKNOWN
+    package_dir: "01-LONG-FORM/"
+    platform_publications: []   # معرّفات صفوف في PLATFORM-PUBLICATION-REGISTER.csv
+  shorts:
+    - slot: SHORT-01
+      role: ATTRACTION
+      content_id: null
+      state: NOT_READY
+      package_dir: "02-SHORT-01/"
+      platform_publications: []
+    - slot: SHORT-02
+      role: ANSWER
+      content_id: null
+      state: NOT_READY
+      package_dir: "03-SHORT-02/"
+      platform_publications: []
+    - slot: SHORT-03
+      role: CONVERSION
+      content_id: null
+      state: NOT_READY
+      package_dir: "04-SHORT-03/"
+      platform_publications: []
+
+# --- 2. القوائم -----------------------------------------------------------
+playlists:
+  primary: null           # قائمة واحدة فقط — YT-PL-001 قائمة صيغة لا تصلح
+  secondary: []           # كل إضافة تحتاج مبررًا مكتوبًا
+
+# --- 3. المجتمع -----------------------------------------------------------
+community:
+  posts: []               # مراجع صفوف COMMUNITY_POST
+  pinned_comment: null    # مرجع صف PINNED_COMMENT
+  moderation_log: "06-COMMENT-MANAGEMENT/COMMENT-MODERATION-LOG.csv"
+
+# --- 4. التوجيه -----------------------------------------------------------
+routing:
+  recommended_next_content_id: null
+  end_screen_video_id: null
+  end_screen_playlist_id: null
+  fallback_playlist_id: null
+  rationale: null         # سبب كل توصية — مطلوب عند التعبئة
+
+# --- 5. ملخص AI -----------------------------------------------------------
+ai_summary:
+  kind: null              # INTERNAL_DOC | AUDIO_ONLY | PUBLISHED_VIDEO
+  published_separately: false
+  content_id: null        # فقط إن كان PUBLISHED_VIDEO
+
+# --- 6. التحليلات ---------------------------------------------------------
+analytics:
+  windows: ["48h", "7d", "28d"]
+  report_refs: []         # مسارات تقارير مشتقة — لا أرقام هنا
+
+# --- 7. التحقق ------------------------------------------------------------
+verification:
+  external_url_verified: false
+  last_checked_at: null
+  notes: null
