@@ -11,10 +11,10 @@ permissions:
     resource: "02-المحتوى-والأفكار/**"
     effect: allow
   - action: edit
-    resource: "04-الإنتاج-والفيديوهات/05-السجلات-والبيانات/**"
+    resource: "04-الإنتاج-والفيديوهات/بيانات-الإنتاج-والأصول/**"
     effect: allow
   - action: edit
-    resource: "00-الإدارة-والحوكمة/03-نظام-التشغيل/**"
+    resource: "00-الإدارة-والحوكمة/أدلة-التشغيل-والمراحل-والبروتوكولات/**"
     effect: allow
   - action: shell
     resource: "*"

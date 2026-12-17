@@ -57,7 +57,7 @@ number to fill a table.
 7. **Record the per-video lesson block:** initial hypothesis, packaging used,
    audience response, what worked, what failed, plausible causes, and the one
    concrete next change.
-8. **Save only inside** `07-الجودة-والتحليلات/05-السجلات-والبيانات/سجل-الأداء-والتعلم/`.
+8. **Save only inside** `07-الجودة-والتحليلات/تقارير-الأداء-والدروس-المستفادة/`.
    If the manager wants the report inside the video folder, return the text and
    let the manager place it.
 
