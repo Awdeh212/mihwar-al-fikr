@@ -1,0 +1,9 @@
+department_id,department_name,directory,status,notes
+DEP-01,الاستراتيجية والاستخبارات التنافسية,01-استراتيجية-القناة-وهوية-الجمهور-والمنافسون,STRUCTURE_CREATED,PENDING REVIEW
+DEP-02,المحتوى وإدارة الأفكار,02-الأفكار-والفيديوهات-وقوائم-التشغيل-وأرشيف-القناة,STRUCTURE_CREATED,PENDING REVIEW
+DEP-03,البحث والتطوير التحريري,03-أبحاث-المنافسين-وملفات-القنوات-المنافسة,STRUCTURE_CREATED,PENDING REVIEW
+DEP-04,الإنتاج وما بعد الإنتاج,04-إنتاج-الفيديوهات-والهويات-والأصول,STRUCTURE_CREATED,PENDING REVIEW
+DEP-05,التسويق والتوزيع,05-التسويق-وخطط-التوزيع-والنشر-على-المنصات,STRUCTURE_CREATED,PENDING REVIEW
+DEP-06,إدارة المجتمع,06-تفاعل-الجمهور-وإدارة-المجتمع,STRUCTURE_CREATED,PENDING REVIEW
+DEP-07,الجودة والتحليلات والتعلم,07-الجودة-وتحليلات-الأداء-والدروس-المستفادة,STRUCTURE_CREATED,PENDING REVIEW
+DEP-08,العمليات التقنية وإدارة المعرفة,08-العمليات-التقنية-واختبار-الوكلاء,STRUCTURE_CREATED,PENDING REVIEW

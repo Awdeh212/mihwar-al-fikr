@@ -11,34 +11,34 @@ permissions:
     resource: "_وارد-2026-12-17/**"
     effect: allow
   - action: edit
-    resource: "00-الإدارة-والحوكمة/**"
+    resource: "00-الحوكمة-والموارد-البشرية-ونظام-التشغيل/**"
     effect: allow
   - action: edit
-    resource: "01-الاستراتيجية-والمنافسون/**"
+    resource: "01-استراتيجية-القناة-وهوية-الجمهور-والمنافسون/**"
     effect: allow
   - action: edit
-    resource: "02-المحتوى-والأفكار/**"
+    resource: "02-الأفكار-والفيديوهات-وقوائم-التشغيل-وأرشيف-القناة/**"
     effect: allow
   - action: edit
-    resource: "03-البحث-والتدقيق/**"
+    resource: "03-أبحاث-المنافسين-وملفات-القنوات-المنافسة/**"
     effect: allow
   - action: edit
-    resource: "04-الإنتاج-والفيديوهات/**"
+    resource: "04-إنتاج-الفيديوهات-والهويات-والأصول/**"
     effect: allow
   - action: edit
-    resource: "05-التسويق-والنشر/**"
+    resource: "05-التسويق-وخطط-التوزيع-والنشر-على-المنصات/**"
     effect: allow
   - action: edit
-    resource: "06-المجتمع-والتعليقات/**"
+    resource: "06-تفاعل-الجمهور-وإدارة-المجتمع/**"
     effect: allow
   - action: edit
-    resource: "07-الجودة-والتحليلات/**"
+    resource: "07-الجودة-وتحليلات-الأداء-والدروس-المستفادة/**"
     effect: allow
   - action: edit
-    resource: "08-التقنية-والمعرفة/**"
+    resource: "08-العمليات-التقنية-واختبار-الوكلاء/**"
     effect: allow
   - action: edit
-    resource: "09-الأرشيف/**"
+    resource: "09-الأرشيف-والمحفوظات-السابقة/**"
     effect: allow
   - action: subagent
     resource: "*"
@@ -72,7 +72,7 @@ permissions:
 | الرمز | `EMP-027` |
 | الدور | موظف الترحيل والأرشيف |
 | الوكيل | `migration-agent` |
-| الإدارة | `08-التقنية-والمعرفة` |
+| الإدارة | `08-العمليات-التقنية-واختبار-الوكلاء` |
 | يتبع | `EMP-001` |
 
 ## 2. ما تفعله

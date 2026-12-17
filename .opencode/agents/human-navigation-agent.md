@@ -8,13 +8,13 @@ permissions:
     resource: "*"
     effect: deny
   - action: edit
-    resource: "00-الإدارة-والحوكمة/**"
+    resource: "00-الحوكمة-والموارد-البشرية-ونظام-التشغيل/**"
     effect: allow
   - action: edit
-    resource: "02-المحتوى-والأفكار/**"
+    resource: "02-الأفكار-والفيديوهات-وقوائم-التشغيل-وأرشيف-القناة/**"
     effect: allow
   - action: edit
-    resource: "04-الإنتاج-والفيديوهات/**"
+    resource: "04-إنتاج-الفيديوهات-والهويات-والأصول/**"
     effect: allow
   - action: shell
     resource: "*"

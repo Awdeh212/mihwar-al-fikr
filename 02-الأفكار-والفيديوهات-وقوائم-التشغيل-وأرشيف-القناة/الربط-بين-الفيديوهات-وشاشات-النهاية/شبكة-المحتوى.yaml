@@ -1,0 +1,161 @@
+# =============================================================================
+# شبكة-المحتوى.yaml — عقد العلاقات المقترحة لشبكة محتوى «محور الفكر»
+# الحالة: PROPOSED — مخطط فقط. لا صف معتمدًا فيه. لا نشر ولا اعتماد.
+# -----------------------------------------------------------------------------
+# تحذير بنيوي (ملزم): الأنواع الثلاثة لا تُخلط.
+#   1) علاقة إنتاج   : PARENT_OF / CHILD_OF      — من ولد من (الأب ← الشورتات)
+#   2) تصنيف/عضوية   : PRIMARY_MEMBERSHIP / SECONDARY_MEMBERSHIP — في أي قائمة يقع
+#   3) مشاهدة/انتقال : RELATED_TO / RECOMMENDED_NEXT / END_SCREEN_VIDEO /
+#                      END_SCREEN_PLAYLIST / SHORT_RELATED_VIDEO — إلى أين يمشي المشاهد
+# علاقة إنتاج ليست توصية، وعضوية ليست انتقالًا، والانتقال ليس إنتاجًا.
+# -----------------------------------------------------------------------------
+# معرّفات الإنتاج (V001 · S-L001-01 · S-L001-02 · S-L001-03) ليست عقد شبكة.
+# هي مراجع إنتاج فقط، ولا تُستخدم في source/target.
+# -----------------------------------------------------------------------------
+# عربية أصلية. معرّفات الحقول إنجليزية مسموحة. لا معرّف YouTube مُخترع هنا.
+# =============================================================================
+
+version: 1
+status: PROPOSED
+
+# --- أنواع العلاقات: تسعة بالضبط. لا عاشر بلا قرار مالك. ------------------
+relationship_types:
+  PRIMARY_MEMBERSHIP:
+    family: MEMBERSHIP
+    direction: video -> playlist
+    rule: عضوية أساسية واحدة فقط لكل فيديو؛ القائمة الأساسية تُقرأ من سجل القوائم.
+  SECONDARY_MEMBERSHIP:
+    family: MEMBERSHIP
+    direction: video -> playlist
+    rule: عضوية إضافية مسموحة، لكنها بلا reason غير صالحة (V-03).
+  PARENT_OF:
+    family: PRODUCTION
+    direction: long_video -> short
+    rule: أب إنتاجي واحد؛ لا أب لشورت بلا دليل موثق (V-05).
+  CHILD_OF:
+    family: PRODUCTION
+    direction: short -> long_video
+    rule: الوجه المعاكس لـ PARENT_OF؛ لا يُسجَّل الاثنان معًا للعلاقة نفسها بلا داعٍ.
+  RELATED_TO:
+    family: VIEWING
+    direction: any -> any
+    rule: صلة مشاهدة عامة؛ ليست عضوية وليست إنتاجًا.
+  RECOMMENDED_NEXT:
+    family: VIEWING
+    direction: any -> any
+    rule: توصية مشروطة بسبب مكتوب؛ لا توصية بلا سبب (V-06).
+  END_SCREEN_VIDEO:
+    family: VIEWING
+    direction: any -> video
+    rule: هدف الشاشة الختامية فيديو موجود فعلًا (V-09).
+  END_SCREEN_PLAYLIST:
+    family: VIEWING
+    direction: any -> playlist
+    rule: هدف الشاشة الختامية قائمة موجودة فعلًا (V-09).
+  SHORT_RELATED_VIDEO:
+    family: VIEWING
+    direction: short -> video
+    rule: ربط شورت بفيديو طويل ذي صلة؛ لا يُحوَّل إلى عضوية.
+
+# --- الحقول الإلزامية لكل صف علاقة: تسعة، بلا استثناء. --------------------
+required_fields:
+  - id
+  - type
+  - source
+  - target
+  - reason
+  - status
+  - evidence
+  - created_by
+  - updated_at
+
+# --- حالات الصف: خمس. لا صف VERIFIED اليوم. -------------------------------
+status_enum:
+  - PROPOSED            # مقترحة، لم تُراجع
+  - NEEDS_OWNER_APPROVAL # تحتاج قرار مالك
+  - VERIFIED            # لا صف VERIFIED اليوم — تحتاج دليلًا موثقًا
+  - REJECTED            # مرفوضة، تبقى ظاهرة لا تُحذف
+  - PENDING_EVIDENCE    # متوقفة على دليل ناقص
+
+# --- نموذج العقد: لا تُخترع عقدة داخل هذا الملف. --------------------------
+node_model:
+  description: >-
+    هذا الملف يحمل العلاقات فقط. عقد الشبكة تُحال إلى فهارس المحتوى القائمة،
+    وهذا الملف لا يكرر بياناتها ولا يعيد تسميتها.
+  node_sources:
+    videos: 02-الأفكار-والفيديوهات-وقوائم-التشغيل-وأرشيف-القناة/فهارس-الفيديوهات-وسجلاتها/فهرس-الفيديوهات.md
+    playlists: 02-الأفكار-والفيديوهات-وقوائم-التشغيل-وأرشيف-القناة/قوائم-التشغيل-وعضوياتها/فهرس-قوائم-التشغيل.md
+  production_reference_note: >-
+    V001 و S-L001-01/S-L001-02/S-L001-03 معرّفات إنتاج لا عقد،
+    ولا يصح إدخالها في source أو target (V-08).
+
+# --- أمثلة شكلية فقط: معرّفات وهمية، ممنوع معرّف حقيقي في الأمثلة. --------
+examples:
+  marker: EXAMPLE_ONLY
+  note: معرّفات وهمية للتوضيح الشكلي فقط؛ لا وجود لها على YouTube.
+  samples:
+    - id: REL-EXAMPLE-001
+      type: PARENT_OF
+      source: VID-9001
+      target: VID-9002
+      reason: EXAMPLE_ONLY — توضيح علاقة إنتاج، ليست علاقة حقيقية.
+      status: PROPOSED
+      evidence: EXAMPLE_ONLY
+      created_by: example
+      updated_at: 2026-12-07
+    - id: REL-EXAMPLE-002
+      type: PRIMARY_MEMBERSHIP
+      source: VID-9001
+      target: YT-PL-900
+      reason: EXAMPLE_ONLY — توضيح عضوية أساسية.
+      status: PROPOSED
+      evidence: EXAMPLE_ONLY
+      created_by: example
+      updated_at: 2026-12-07
+  fake_node_ids:
+    - VID-9001
+    - VID-9002
+    - YT-PL-900
+
+# --- قواعد التحقق: عشر. ---------------------------------------------------
+validation:
+  V-01: لكل علاقة source و target موجودان في الفهارس.
+  V-02: لكل فيديو عضوية أساسية واحدة فقط (PRIMARY_MEMBERSHIP).
+  V-03: SECONDARY_MEMBERSHIP بلا reason غير صالحة.
+  V-04: صفر مرجع معلّق — لا source ولا target بلا سجل.
+  V-05: لا أب لشورت بلا دليل موثق.
+  V-06: لا RECOMMENDED_NEXT بلا سبب مكتوب.
+  V-07: لا صف VERIFIED بلا دليل (evidence) قابل للفحص.
+  V-08: لا استخدام معرّف إنتاج (V001 / S-L001-*) عقدةً في source أو target.
+  V-09: أهداف END_SCREEN_VIDEO و END_SCREEN_PLAYLIST يجب أن تكون موجودة.
+  V-10: لا علاقة مكررة (type + source + target معًا).
+
+# --- العلاقات الفعلية: فارغة عن قصد حتى الجرد. ---------------------------
+# مراجعة 2026-12-17 (EMP-029): اقتراحات التوزيع/التشبيك لـ V001 · V002 · فيديو-003
+# محفوظة في ملفات المشاريع (00-بيانات المشروع/التوزيع-والقوائم-وشاشة-النهاية.md)
+# ولا تُسجَّل علاقات هنا: معرّفات الإنتاج ليست عُقدًا (V-08)، ولا YouTube ID متحقق.
+relationships: []
+
+# --- العقد الفعلية: فارغة عن قصد؛ تُقرأ من الفهارس. ----------------------
+nodes: []
+
+# --- مسائل مفتوحة: ست، كلها NEEDS_CONFIRMATION. --------------------------
+open_issues:
+  - id: OI-01
+    status: NEEDS_CONFIRMATION
+    issue: معرّف YouTube لـ V001 غير متوفر؛ لا عقدة قابلة للتحقق بعد.
+  - id: OI-02
+    status: NEEDS_CONFIRMATION
+    issue: لا جرد مؤكد لعدد 96 فيديو/شورت؛ العدد يحتاج مطابقة فعلية.
+  - id: OI-03
+    status: NEEDS_CONFIRMATION
+    issue: مطابقة PL-004 غير منشأة؛ عضوياتها غير قابلة للتسجيل.
+  - id: OI-04
+    status: NEEDS_CONFIRMATION
+    issue: العضوية الأساسية لكل فيديو تحتاج قرار مالك قبل التسجيل.
+  - id: OI-05
+    status: NEEDS_CONFIRMATION
+    issue: لا أدلة مشاهدة/شاشات ختامية متحققة؛ كل علاقة انتقالية تبقى مقترحة.
+  - id: OI-06
+    status: NEEDS_CONFIRMATION
+    issue: اقتراحات توزيع وتشبيك V001/V002/فيديو-003 مسجّلة في ملفات المشاريع فقط (2026-12-17)؛ لا تُترجم إلى علاقات هنا قبل وجود content_id وYouTube video ID متحقق (V-08 · V-01 · V-09).
