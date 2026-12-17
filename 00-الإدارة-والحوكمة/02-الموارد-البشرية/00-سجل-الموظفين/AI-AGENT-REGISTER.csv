@@ -1,0 +1,12 @@
+agent_id,agent_type,employee_id,agent_filename,purpose,department_or_service,status,notes
+orchestrator,EMPLOYEE_AGENT,EMP-001,orchestrator.md,تنسيق المهام وتوجيه الموظفين المعتمدين ومتابعة التسليمات والإبلاغ عن الاعتمادات,الإدارة التنفيذية,ACTIVE,Primary agent; 10 authorized employee subagents
+strategy-agent,EMPLOYEE_AGENT,EMP-002,strategy-agent.md,تقييم الأفكار وتحديد الزاوية والجمهور والأولوية,الاستراتيجية والاستخبارات التنافسية,ACTIVE,Subagent; no independent approval
+research-agent,EMPLOYEE_AGENT,EMP-003,research-agent.md,البحث وجمع الأدلة والتحقق من الادعاءات,البحث والتطوير التحريري,ACTIVE,Subagent; no independent approval
+script-agent,EMPLOYEE_AGENT,EMP-004,script-agent.md,كتابة السكريبتات الطويلة والقصيرة وهندسة السرد,البحث والتطوير التحريري,ACTIVE,Subagent; scoped production access; no independent approval
+visual-agent,EMPLOYEE_AGENT,EMP-005,visual-agent.md,التوجيه البصري وقصة المشاهد ومتطلبات الصوت وخطة المونتاج,الإنتاج وما بعد الإنتاج,ACTIVE,Subagent; scoped production access; no independent approval
+qa-agent,EMPLOYEE_AGENT,EMP-006,qa-agent.md,النقد التحريري المستقل ومراجعة الجودة وتحليل الأداء,الجودة والتحليلات والتعلم,ACTIVE,Subagent; read-only reviewer
+archive-review-agent,EMPLOYEE_AGENT,EMP-026,archive-review-agent.md,مراجعة الأرشيف القديم ومقارنته بالهيكل الجديد وإصدار تقارير الفروق,العمليات التقنية وإدارة المعرفة,ACTIVE,Subagent; read + write reports only; no migration/approval
+migration-agent,EMPLOYEE_AGENT,EMP-027,migration-agent.md,نقل الملفات الناقصة المعتمدة إلى القسم الصحيح وتحديث سجل الترحيل,العمليات التقنية وإدارة المعرفة,ACTIVE,Subagent; scoped move permissions; no delete/approval
+employee-improvement-agent,EMPLOYEE_AGENT,EMP-028,employee-improvement-agent.md,مراجعة أدوار الموظفين وملفاتهم وسجلاتهم وتحسين تعريفات الأدوار,الحوكمة والتشغيل,ACTIVE,Subagent; scoped HR/agent-definition edit; no approval
+channel-archive-agent,EMPLOYEE_AGENT,EMP-029,channel-archive-agent.md,بناء أرشيف القناة الذاتية وتحديث قاعدة بيانات الفيديوهات والقوائم وشبكة التشبيك وشاشات النهاية,المحتوى وإدارة الأفكار,ACTIVE,Subagent; scoped channel-archive/content-graph edit; no publish/approval
+human-navigation-agent,EMPLOYEE_AGENT,EMP-030,human-navigation-agent.md,مراجعة تسمية المجلدات وتوحيد التسمية العربية ودليل المراجعة البشرية وتحديث الروابط,الحوكمة والتشغيل,ACTIVE,Subagent; scoped folder-naming edit; does not touch .opencode or opencode.json; no delete/approval

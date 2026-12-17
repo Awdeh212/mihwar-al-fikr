@@ -1,0 +1,9 @@
+department_id,department_name,directory,status,notes
+DEP-01,الاستراتيجية والاستخبارات التنافسية,01-الاستراتيجية-والمنافسون,STRUCTURE_CREATED,PENDING REVIEW
+DEP-02,المحتوى وإدارة الأفكار,02-المحتوى-والأفكار,STRUCTURE_CREATED,PENDING REVIEW
+DEP-03,البحث والتطوير التحريري,03-البحث-والتدقيق,STRUCTURE_CREATED,PENDING REVIEW
+DEP-04,الإنتاج وما بعد الإنتاج,04-الإنتاج-والفيديوهات,STRUCTURE_CREATED,PENDING REVIEW
+DEP-05,التسويق والتوزيع,05-التسويق-والنشر,STRUCTURE_CREATED,PENDING REVIEW
+DEP-06,إدارة المجتمع,06-المجتمع-والتعليقات,STRUCTURE_CREATED,PENDING REVIEW
+DEP-07,الجودة والتحليلات والتعلم,07-الجودة-والتحليلات,STRUCTURE_CREATED,PENDING REVIEW
+DEP-08,العمليات التقنية وإدارة المعرفة,08-التقنية-والمعرفة,STRUCTURE_CREATED,PENDING REVIEW

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permissions": [
+    {
+      "action": "filesystem_*",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "action": "filesystem_write_file",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "action": "filesystem_edit_file",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "action": "filesystem_create_directory",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "action": "filesystem_move_file",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "action": "filesystem_read_file",
+      "resource": "*",
+      "effect": "allow"
+    }
+  ],
+  "mcp": {
+    "filesystem": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "."
+      ]
+    }
+  }
+}

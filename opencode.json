@@ -17,29 +17,29 @@
       "effect": "allow"
     },
     {
-      "action": "read",
-      "resource": "04-الإنتاج-والأصول/05-السجلات-والبيانات/مشاريع-الإنتاج/2026/فيديو-001/**",
-      "effect": "deny"
-    },
-    {
-      "action": "read",
-      "resource": "C:/Users/ALlahabi/OneDrive/Desktop/mihwar-al-fikr/04-الإنتاج-والأصول/05-السجلات-والبيانات/مشاريع-الإنتاج/2026/فيديو-001/**",
+      "action": "edit",
+      "resource": "04-الإنتاج-والفيديوهات/05-السجلات-والبيانات/مشاريع-الإنتاج/2026/V001 — لماذا تسمح للآخرين بسرقة راحتك النفسية/**",
       "effect": "deny"
     },
     {
       "action": "edit",
-      "resource": "04-الإنتاج-والأصول/05-السجلات-والبيانات/مشاريع-الإنتاج/2026/فيديو-001/**",
-      "effect": "deny"
-    },
-    {
-      "action": "edit",
-      "resource": "C:/Users/ALlahabi/OneDrive/Desktop/mihwar-al-fikr/04-الإنتاج-والأصول/05-السجلات-والبيانات/مشاريع-الإنتاج/2026/فيديو-001/**",
+      "resource": "C:/Users/ALlahabi/OneDrive/Desktop/mihwar-al-fikr/04-الإنتاج-والفيديوهات/05-السجلات-والبيانات/مشاريع-الإنتاج/2026/V001 — لماذا تسمح للآخرين بسرقة راحتك النفسية/**",
       "effect": "deny"
     }
   ],
   "agents": {
     "orchestrator": {
       "permissions": [
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "deny"
+        },
         {
           "action": "subagent",
           "resource": "*",
@@ -69,6 +69,31 @@
           "action": "subagent",
           "resource": "qa-agent",
           "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "archive-review-agent",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "migration-agent",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "employee-improvement-agent",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "channel-archive-agent",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "human-navigation-agent",
+          "effect": "allow"
         }
       ]
     }
@@ -76,17 +101,7 @@
   "policies": [
     {
       "action": "tool.use",
-      "resource": "read:*فيديو-001*",
-      "effect": "deny"
-    },
-    {
-      "action": "tool.use",
-      "resource": "edit:*فيديو-001*",
-      "effect": "deny"
-    },
-    {
-      "action": "tool.use",
-      "resource": "glob:*فيديو-001*",
+      "resource": "edit:*V001 — لماذا تسمح للآخرين بسرقة راحتك النفسية*",
       "effect": "deny"
     }
   ]
